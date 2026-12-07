@@ -1,0 +1,80 @@
+========== RAPORT JMX ==========
+
+MEMORIE HEAP
+Utilizata: 7915.86 MiB
+Alocata JVM: 7988.00 MiB
+Maxima: 8032.00 MiB
+Procent utilizare: 98.55%
+
+MEMORIE NON-HEAP
+Utilizata: 12.37 MiB
+Alocata: 16.31 MiB
+
+MEMORY POOLS
+
+CodeHeap 'non-nmethods'
+Tip: Non-heap memory
+Utilizata: 1.40 MiB
+Maxima: 7.25 MiB
+Varf istoric pool: 3.23 MiB
+
+Metaspace
+Tip: Non-heap memory
+Utilizata: 5.94 MiB
+Maxima: Nedisponibil
+Varf istoric pool: 5.94 MiB
+
+CodeHeap 'profiled nmethods'
+Tip: Non-heap memory
+Utilizata: 3.07 MiB
+Maxima: 116.31 MiB
+Varf istoric pool: 3.58 MiB
+
+Compressed Class Space
+Tip: Non-heap memory
+Utilizata: 0.63 MiB
+Maxima: 1024.00 MiB
+Varf istoric pool: 0.63 MiB
+
+G1 Eden Space
+Tip: Heap memory
+Utilizata: 0.00 MiB
+Maxima: Nedisponibil
+Varf istoric pool: 404.00 MiB
+
+G1 Old Gen
+Tip: Heap memory
+Utilizata: 7915.82 MiB
+Maxima: 8032.00 MiB
+Varf istoric pool: 7915.82 MiB
+
+G1 Survivor Space
+Tip: Heap memory
+Utilizata: 0.04 MiB
+Maxima: Nedisponibil
+Varf istoric pool: 4.00 MiB
+
+CodeHeap 'non-profiled nmethods'
+Tip: Non-heap memory
+Utilizata: 1.33 MiB
+Maxima: 116.44 MiB
+Varf istoric pool: 1.33 MiB
+
+GARBAGE COLLECTION
+
+Collector: G1 Young Generation
+Numar colectari: 112
+Timp colectare: 114 ms
+
+Collector: G1 Concurrent GC
+Numar colectari: 86
+Timp colectare: 51 ms
+
+Collector: G1 Old Generation
+Numar colectari: 5
+Timp colectare: 179 ms
+
+Total colectari cunoscute: 203
+Timp GC cumulat: 344 ms
+
+================================
