@@ -1,0 +1,4 @@
+Input,Elemente,Reducere,Timp_ns,Timp_ms,Timp_secunde,Timp_minute,Output
+file:///C:/Eclipse/SortareParalelaVar4/input/vector_100000.txt,100000,2,1537585000,1537.585,1.538,0.025626,file:///C:/Eclipse/SortareParalelaVar4/rezultate/hadoop/sortare_100000_716408201339200
+file:///C:/Eclipse/SortareParalelaVar4/input/vector_1000000.txt,1000000,3,2084542000,2084.542,2.085,0.034742,file:///C:/Eclipse/SortareParalelaVar4/rezultate/hadoop/sortare_1000000_716425625789700
+file:///C:/Eclipse/SortareParalelaVar4/input/vector_5000000.txt,5000000,2,8120966300,8120.966,8.121,0.135349,file:///C:/Eclipse/SortareParalelaVar4/rezultate/hadoop/sortare_5000000_716500015713100

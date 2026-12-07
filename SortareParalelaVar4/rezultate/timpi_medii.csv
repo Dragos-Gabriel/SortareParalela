@@ -1,0 +1,13 @@
+Elemente,Metoda,Timp_mediu_ms
+100000,Arrays.parallelSort(),0.885
+100000,Arrays.sort(),0.563
+500000,Arrays.parallelSort(),1.182
+500000,Arrays.sort(),2.622
+1000000,Arrays.parallelSort(),2.676
+1000000,Arrays.sort(),11.125
+5000000,Arrays.parallelSort(),15.066
+5000000,Arrays.sort(),92.840
+10000000,Arrays.parallelSort(),29.129
+10000000,Arrays.sort(),186.863
+50000000,Arrays.parallelSort(),161.496
+50000000,Arrays.sort(),1012.881
